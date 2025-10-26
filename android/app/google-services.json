@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "945177242947",
+    "project_id": "picterus-87303",
+    "storage_bucket": "picterus-87303.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945177242947:android:2732c6a5bae51bba7ed3f6",
+        "android_client_info": {
+          "package_name": "com.encoderbytes.picterus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBK0W6hZ6X9iN2JBwV07faWH9zFUeJXIB8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
